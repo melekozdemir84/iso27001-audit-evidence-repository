@@ -1,0 +1,2 @@
+Risk_ID,Cause,Event,Impact,Inherent_Risk,Existing_Controls,Treatment,Owner,Due_Date,Residual_Risk,Status
+R-001,Manual termination handoff,Former-user account remains active,Unauthorized access and data manipulation,High,Quarterly access review and manual disablement,Mitigate,IAM Manager,2026-06-30,Medium,Closed after retest

@@ -1,0 +1,4 @@
+User_ID,Role,Access_Decision,Reviewer,Decision_Date,Action_Status
+USR-001,Payroll Analyst,Retain,Application Owner,2026-04-05,Complete
+USR-002,Payroll Administrator,Modify,Application Owner,2026-04-05,Complete
+USR-003,Former Employee,Remove,Application Owner,2026-04-05,Completed late
