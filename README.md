@@ -22,7 +22,7 @@ The repository organizes evidence in the order an auditor or control reviewer wo
 | 02-control-catalog | Control catalog and evidence matrix workbook |
 | 03-policies-and-procedures | Sample policies and procedures |
 | 04-control-evidence | Control-specific design and operating evidence |
-| 05-audit-management | Audit request and evidence validation templates |
+| 05-audit-management |Evidence validation checklist applied before any control conclusion |
 | 06-findings-and-remediation | Findings, actions, retests, and closure records |
 | 07-risk-and-exceptions | Risk and exception templates |
 | 08-reporting | Status and management reporting templates |
