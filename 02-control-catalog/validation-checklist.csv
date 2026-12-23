@@ -1,0 +1,5 @@
+Evidence ID,Control ID,Evidence item,Source,Period covered,Complete,Accurate,Authorized,Exception noted,Reviewer notes
+EV-A518-01,A.5.18,Quarterly access review export,IAM platform,Q1 FY2026,Yes,Yes,Yes,No,Population and review period confirmed
+EV-A518-02,A.5.18,Reviewer approval record,Ticketing system,Q1 FY2026,Yes,Yes,Yes,No,Approved by the assigned application owner
+EV-A518-03,A.5.18,Termination sample and disable timestamp,HR and IAM records,Q1 FY2026,Yes,Yes,Yes,Yes,One account disabled after the required deadline
+EV-A518-04,A.5.18,Remediation and retest record,Ticketing system,Q2 FY2026,Yes,Yes,Yes,No,Retest confirmed automated deprovisioning
