@@ -1,0 +1,6 @@
+record_id,user_id,role,termination_date,hr_feed_received,required_disable_by,actual_disable_timestamp,within_requirement,evidence_source,notes
+TRM-2026-041,USR-114,Accounts Payable Clerk,2026-07-01,2026-07-01,2026-07-02,2026-07-01 18:42,Yes,HR termination feed; IAM disable log,Disabled same day by automated workflow.
+TRM-2026-042,USR-121,Field Technician,2026-07-02,2026-07-02,2026-07-03,2026-07-02 20:15,Yes,HR termination feed; IAM disable log,Disabled same day by automated workflow.
+TRM-2026-045,USR-130,Payroll Administrator,2026-07-03,2026-07-03,2026-07-06,2026-07-06 09:08,Yes,HR termination feed; IAM disable log; daily exception report,"Friday termination; next business day is Monday 2026-07-06. Appeared on the 2026-07-06 exception report and was cleared the same morning."
+TRM-2026-049,USR-138,Contract Analyst,2026-07-09,2026-07-09,2026-07-10,2026-07-09 17:55,Yes,HR termination feed; IAM disable log,Disabled same day by automated workflow.
+TRM-2026-052,USR-144,Help Desk Technician,2026-07-10,2026-07-13,2026-07-14,2026-07-13 11:20,Yes,HR termination feed; IAM disable log; daily exception report,"HR feed delivered on the next business day after a Friday separation. Disablement completed within one business day of feed receipt. Feed-delivery lag raised with HR Operations as an observation; it did not breach the access-removal requirement."
