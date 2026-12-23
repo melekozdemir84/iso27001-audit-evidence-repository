@@ -1,11 +1,19 @@
-# Audit Management
+# 05 — Audit Management
 
-This folder contains simulated templates for audit requests, evidence collection, evidence validation, reviewer follow-up, and audit status tracking.
+Simulated portfolio folder. Fictional content.
 
-## Planned Contents
+This folder holds the working documents used to run a review: how evidence is requested,
+and how it is checked before a control is concluded on.
 
-- Audit request list
-- Evidence request tracker
-- Evidence validation checklist
-- Reviewer follow-up log
-- Audit status report
+## Contents
+
+| File | Purpose |
+|---|---|
+| `evidence-validation-checklist.md` | Applied to every artefact before a conclusion is recorded. Seven gates: relevant, complete, accurate, authorised, current, traceable, sufficient. Any failed gate stops the conclusion. |
+
+## Not included in this version
+
+This is a portfolio repository, not a complete audit toolkit. An audit request list,
+an evidence request tracker, a reviewer follow-up log and a period status report would
+sit here in a working environment. The status report format is illustrated instead in
+`08-reporting/audit-status-summary.md`.
